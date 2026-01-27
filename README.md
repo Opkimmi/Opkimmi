@@ -1,5 +1,5 @@
 # Hey there! 👋 I'm Kim
-**Cybersecurity Student | CTF Enthusiast | Reverse Engineering**
+**Cybersecurity Student | CTF Enthusiast | Reverse Engineering\n**
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kim_Ystebø-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/kim-ystebø)
 [![Discord](https://img.shields.io/badge/Discord-Kimy2887-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.com)
 ---
