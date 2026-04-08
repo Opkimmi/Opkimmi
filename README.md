@@ -25,7 +25,7 @@ Cybersecurity student with a passion for breaking things (legally) and understan
 - 🛡️ **Offensive Security** — Penetration testing, red teaming
 ## 🌱 Currently Learning
 - Advanced C programming & memory exploitation
-- Cryptographic implementations and attacks
+- Machine Learning & Federated Learning - Focused on IoMT 
 - IoT/OT Security
 ## 🤝 Let's Collaborate
 I'm always down to team up on **CTF competitions** or interesting **security research projects**. If you're into breaking stuff or building secure systems, let's connect!
