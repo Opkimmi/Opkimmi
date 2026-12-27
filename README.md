@@ -8,6 +8,7 @@ Cybersecurity student with a passion for breaking things (legally) and understan
 ## 🏆 CTF Achievements
 | Competition | Team | Placement | Notes |
 |-------------|------|-----------|-------|
+| **Huntress CTF 2026** | Quorra | 14/2715 | | Top 1% - All challenges completed |
 | **Cybertalent 2025** (E-tjenesten) | Individual | 🥉 10/383 | Top 3% — 42/45 challenges (93.3%) |
 | **Huntress CTF 2025** | Quorra | 🥇 148/6,951 teams | Top 2% — 57/65 challenges (87.7%) |
 | **EPT 2025** (Equinor) | Quorra | 🌍 16/100 Global | 🎓 4th in Student Division |
