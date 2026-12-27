@@ -1,10 +1,10 @@
 # Hey there! 👋 I'm Kim
-**Cybersecurity Student | CTF Enthusiast | Reverse Engineering**
+**CISO/CTO | CTF Enthusiast |**
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kim_Ystebø-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/kim-ystebø)
 [![Discord](https://img.shields.io/badge/Discord-Kimy2887-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.com)
 ---
 ## 🔐 About Me
-Cybersecurity student with a passion for breaking things (legally) and understanding how systems work under the hood. Currently serving as **CTF-responsible** for [Helt Sikker](https://heltsikker.no) — a student cybersecurity organization in Bergen, Norway.
+Cybersecurity student with a passion for breaking things (legally) and understanding how systems work under the hood. Currently serving as **CTF-responsible** for [Helt Sikker](https://heltsikker.no) — a student cybersecurity organization in Bergen, Norway. 
 ## 🏆 CTF Achievements
 | Competition | Team | Placement | Notes |
 |-------------|------|-----------|-------|
